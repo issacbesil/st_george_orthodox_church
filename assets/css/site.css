@@ -176,3 +176,25 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 @media (max-width:960px){.hier.comm{grid-template-columns:1fr 1fr}}
 .nav-links>a.btn-gold,.scrolled .nav-links>a.btn-gold{background:var(--gold);color:#2b1c05;padding:10px 20px}
 .nav-links>a.btn-gold:hover{background:var(--gold-2)}
+/* ===== Malayalam-first typography ===== */
+body{font-family:'Source Sans 3','Noto Sans Malayalam',system-ui,sans-serif;line-height:1.85}
+h1,h2,h3{font-family:'Cinzel','Noto Serif Malayalam',Georgia,serif;line-height:1.35}
+.en{display:block;font:600 15px/1.4 'Source Sans 3',sans-serif;letter-spacing:.06em;color:var(--muted);margin-top:8px}
+#services .en,.give .en,.page-hero .en,.hero .en{color:#e3cfc7}
+.sec-head h2{font-size:clamp(26px,3.6vw,40px)}
+.hero h1{font-size:clamp(30px,4.4vw,54px);line-height:1.35}
+.hero .h1en{display:block;font:700 clamp(18px,2vw,24px)/1.3 'Cinzel',serif;color:var(--gold-2);margin-top:10px;letter-spacing:.02em}
+.hero .tag{letter-spacing:.12em}
+.hero .tagen{font:600 13px 'Source Sans 3',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#cdb8a9;margin:-4px 0 16px}
+.page-hero h1{font-size:clamp(30px,4.4vw,52px)}
+.qa b small,.dd-menu a small,.btn small{display:block;font-weight:600;font-size:11.5px;opacity:.75;letter-spacing:.04em}
+.btn small{display:inline;margin-left:6px}
+.logo b{font-family:'Noto Serif Malayalam',serif;font-size:17px}
+.verse blockquote{font-family:'Noto Serif Malayalam','Lora',serif;font-style:normal;font-size:20px;line-height:1.7}
+.verse .ven{display:block;margin-top:8px;font:italic 15px 'Lora',serif;color:var(--muted)}
+.person h3,.card h3,.m h3,.ev h3{line-height:1.4}
+.person .en,.card .en,.m .en,.ev .en{font-size:13px;margin-top:2px}
+.times .row b small{display:block;font:600 13px 'Source Sans 3';color:#ecd3d3;opacity:.9}
+.dropcap:first-letter{float:none;font:inherit;color:inherit;margin:0}
+.times .day,.verse .eyebrow,.hero .tag,.card .date,.person .role{letter-spacing:.03em}
+.hero .tag{font-size:16px}
