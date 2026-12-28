@@ -198,3 +198,72 @@ h1,h2,h3{font-family:'Cinzel','Noto Serif Malayalam',Georgia,serif;line-height:1
 .dropcap:first-letter{float:none;font:inherit;color:inherit;margin:0}
 .times .day,.verse .eyebrow,.hero .tag,.card .date,.person .role{letter-spacing:.03em}
 .hero .tag{font-size:16px}
+/* ================= WARM THEME ================= */
+:root{--maroon:#8a2e2b;--maroon-2:#a8423a;--gold:#d29b3f;--gold-2:#f2cf86;--cream:#fdf7ee;--parch:#f9ecdc;--peach:#fbe4cf;--night:#3b1d17;--ink:#2e211c;--muted:#7a6a5f;--line:#f0dfc6;--sh:0 22px 46px -24px rgba(138,46,43,.35)}
+body{font-family:'Nunito Sans','Manjari',system-ui,sans-serif;font-size:17px;line-height:1.8;background:var(--cream) radial-gradient(1200px 600px at 100% 0,rgba(242,207,134,.18),transparent 60%)}
+h1,h2,h3,h4{font-family:'Cormorant Garamond','Noto Serif Malayalam',Georgia,serif;font-weight:700;letter-spacing:0;line-height:1.15}
+.sec-head h2{font-size:clamp(34px,4.4vw,52px)}
+.sec-head h2,.card h3,.m h3,.ev h3,.person h3,.tl b,.vicar h3{color:var(--maroon)}
+.mlsub{display:block;font:400 17px/1.5 'Manjari','Noto Sans Malayalam',sans-serif;color:var(--muted);margin-top:8px;letter-spacing:0}
+#services .mlsub,.give .mlsub,.page-hero .mlsub{color:#f6dfd0}
+.person h3 .mlsub,.card h3 .mlsub,.m h3 .mlsub,.ev h3 .mlsub,.tl b .mlsub{font-size:14.5px;margin-top:2px;color:var(--muted)}
+.lead2,.card p,.m p,.ev p,.person p,.tl p,.give p,.opts div,.sec-head p{font-family:'Manjari','Nunito Sans',sans-serif}
+.lead2{font-size:18.5px;line-height:1.95;color:#5f5048}
+.eyebrow{color:var(--gold);letter-spacing:.2em}
+.btn{font-family:'Nunito Sans',sans-serif;font-weight:800}
+.btn-gold{background:linear-gradient(135deg,#f2cf86,#d29b3f);color:#3b1d17;box-shadow:0 10px 24px -12px rgba(210,155,63,.9)}
+.btn-maroon{background:linear-gradient(135deg,#a8423a,#8a2e2b);box-shadow:0 10px 24px -12px rgba(138,46,43,.8)}
+/* nav */
+header.nav.scrolled{background:rgba(253,247,238,.95)}
+.logo b{font:700 19px 'Cormorant Garamond',serif}
+.nav-links>a,.dd>button{font-family:'Nunito Sans',sans-serif;font-weight:700}
+/* hero */
+.hero-shade{background:linear-gradient(90deg,rgba(59,29,23,.78) 0%,rgba(74,36,51,.45) 48%,rgba(74,36,51,0) 78%)}
+.hero .ml-hi{display:block;font:400 clamp(18px,2vw,23px) 'Manjari',sans-serif;color:#ffe2b0;margin-bottom:10px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,6vw,80px);line-height:1.02;max-width:760px}
+.hero .tag{font:800 14px 'Nunito Sans',sans-serif;letter-spacing:.32em;color:#ffe2b0;margin:20px 0 14px}
+.hero p.lead{font:400 19px/1.85 'Manjari',sans-serif;color:#fff1e4}
+.qa a{border-radius:22px}
+.qa b{font-family:'Cormorant Garamond',serif;font-size:21px}
+.qa b small{font:400 13px 'Manjari',sans-serif;color:var(--muted);opacity:1}
+.qa .ic{background:var(--peach);border-radius:50%}
+/* arch frames */
+.frame{border-radius:240px 240px 28px 28px;background:linear-gradient(170deg,#f2cf86,#c46b45 55%,#8a2e2b)}
+.frame .ph{padding-top:60px}
+.icon-art{border-radius:220px 220px 26px 26px}
+/* vicar word */
+#vicar-word{padding:20px 0 90px}
+.vword{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;background:linear-gradient(135deg,#fff8ef,#fbe4cf);border:1px solid var(--line);border-radius:32px;padding:40px;box-shadow:var(--sh);position:relative;overflow:hidden}
+.vword:after{content:"“";position:absolute;right:30px;top:-30px;font:700 260px/1 'Cormorant Garamond',serif;color:rgba(210,155,63,.18)}
+.vphoto{text-align:center}.vphoto .avatar{width:180px;height:180px;font-size:46px;margin-bottom:12px}
+.vphoto b{display:block;font:700 22px 'Cormorant Garamond',serif;color:var(--maroon)}.vphoto span{color:var(--muted);font-size:14px}
+.vh{font-size:clamp(34px,4vw,48px);color:var(--maroon);margin:6px 0 12px}
+.vword blockquote{margin:0;font:400 19px/1.95 'Manjari',sans-serif;color:#5a4038;position:relative;z-index:1}
+.vsign{color:var(--muted);margin-top:14px}
+/* sections */
+#services{background:linear-gradient(160deg,#8a2e2b 0%,#a8423a 55%,#c0603f 100%)}
+#services:before{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.35),transparent 65%)}
+.times{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);border-radius:24px}
+.times .day{background:rgba(59,29,23,.18);color:#ffe2b0}
+.times .row b{font-family:'Nunito Sans',sans-serif}
+.times .row b small{font:400 14px 'Manjari',sans-serif;color:#ffe9dc}
+.times .row .t{font-family:'Cormorant Garamond',serif;font-size:26px}
+.verse{border-radius:24px;background:#fff8ef}
+.verse blockquote{font-family:'Manjari',serif;font-size:21px;color:var(--maroon)}
+#news,#saint,#clergy,#committee,#events,#gallery,#give{background:var(--parch)}
+.card,.m,.person,.ev,.cbox,.vicar{border-radius:24px;box-shadow:0 14px 34px -26px rgba(138,46,43,.45)}
+.card .img{border-radius:0}
+.g1{background:linear-gradient(150deg,#f2cf86,#c46b45)}.g2{background:linear-gradient(150deg,#e9c9a0,#8f6b4a)}.g3{background:linear-gradient(150deg,#f4b88a,#a8423a)}.g4{background:linear-gradient(150deg,#f2cf86,#8a2e2b)}.g5{background:linear-gradient(150deg,#fbe4cf,#c0603f)}.g6{background:linear-gradient(150deg,#d9a87a,#5a2a27)}
+.avatar{background:radial-gradient(circle at 50% 35%,#fff3e0 0 22%,#c0603f 23% 60%,#8a2e2b 61%);border-color:var(--gold-2)}
+.m{border-top-color:var(--gold)}
+.ev .d{background:linear-gradient(160deg,#a8423a,#8a2e2b)}
+.give{background:linear-gradient(140deg,#8a2e2b,#b04f3a 60%,#d0803f);border-radius:32px}
+.give .opts div{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)}
+.page-hero{background:linear-gradient(140deg,#4a2433,#8a2e2b 55%,#c0603f)}
+.page-hero h1{font-size:clamp(42px,5.5vw,70px)}
+.page-hero p{font-family:'Manjari',sans-serif}
+.tl:before{border-color:var(--gold)}
+footer{background:#3b1d17}
+footer h4{font-family:'Cormorant Garamond',serif;font-size:19px}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.14)}
+@media (max-width:960px){.vword{grid-template-columns:1fr;text-align:center;padding:30px}.vphoto .avatar{width:140px;height:140px}}
